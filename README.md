@@ -13,9 +13,10 @@ This repository ships **prebuilt Android releases**. The source is private.
 
 **Requirements**: Android 7.0 (API 24)+ / **arm64-v8a** 端末
 
-**Note**: 署名の異なるビルドは上書きインストールできません。以前に別ビルドを入れている場合は先にアンインストールしてください。
+**Note**: 署名の異なるビルドは上書きインストールできません。以前に別ビルドを入れている場合は先にアンインストールしてください（ここで配っているビルド同士は同じ鍵なので、そのまま更新できます）。
 
-> アイコンには現在 **hsh** と表示されます（シェル本体の名前です)。次のビルドで **argo** に統一します。
+> ⏳ **ベータ版はビルドから180日で停止します。** 停止日はアプリ内の **設定 → ヘルプ → バージョン情報** に出ます。
+> 期限が来たら、このページから新しいビルドに入れ替えてください。
 
 ## Beta feedback
 
@@ -31,15 +32,17 @@ This repository ships **prebuilt Android releases**. The source is private.
 **報告のしかた** — [Discord](https://discord.gg/XU2GZcrRR4) へ:
 
 - 何をしたら、何が起きたか（スクショがあると助かります）
-- **`argo info` の出力**（端末・ビルド情報が入ります）
+- **設定（右上の ⚙）→ ヘルプ → バージョン情報 → 「コピー」** で取れる数行を貼ってください
+  （バージョン・ビルド・端末情報が入ります）
 
 ---
 
-**English**: This is a beta. The areas most likely to break are IME/text
-input, reconnect-and-reattach after losing the network, split panes on a
-tablet, and ordinary shell work (pipes, redirects, completion). Report on
-[Discord](https://discord.gg/XU2GZcrRR4) with what you did, what happened,
-and the output of `argo info`.
+**English**: This is a beta, and it stops working 180 days after it was built —
+the exact date is in **Settings → Help → About**. The areas most likely to break
+are IME/text input, reconnect-and-reattach after losing the network, split panes
+on a tablet, and ordinary shell work (pipes, redirects, completion). Report on
+[Discord](https://discord.gg/XU2GZcrRR4) with what you did, what happened, and
+the few lines from **Settings → Help → About → Copy**.
 
 ## Status
 
