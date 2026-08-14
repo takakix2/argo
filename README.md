@@ -1,7 +1,9 @@
 # argo
 
-A real shell in your pocket — a terminal with panes, SSH, and
-sessions that survive disconnects.
+[日本語版はこちら (README_JA.md)](./README_JA.md)
+
+A real shell in your pocket — a terminal with panes, SSH, and sessions that
+survive disconnects.
 
 This repository ships **prebuilt Android releases**. The source is private.
 
@@ -11,38 +13,34 @@ This repository ships **prebuilt Android releases**. The source is private.
 2. Allow "install from unknown sources" when prompted
 3. Open the downloaded file
 
-**Requirements**: Android 7.0 (API 24)+ / **arm64-v8a** 端末
+**Requirements**: Android 7.0 (API 24) or newer, **arm64-v8a** device.
 
-**Note**: 署名の異なるビルドは上書きインストールできません。以前に別ビルドを入れている場合は先にアンインストールしてください（ここで配っているビルド同士は同じ鍵なので、そのまま更新できます）。
+**Note**: builds signed with a different key cannot be installed over each
+other. If you already have a build from somewhere else, uninstall it first.
+Builds published here share one key, so they update in place.
 
-> ⏳ **ベータ版はビルドから180日で停止します。** 停止日はアプリ内の **設定 → ヘルプ → バージョン情報** に出ます。
-> 期限が来たら、このページから新しいビルドに入れ替えてください。
+> ⏳ **A beta build stops working 180 days after it was built.** The exact date
+> is in **Settings → Help → About**. When it expires, replace it with a newer
+> build from this page.
 
 ## Beta feedback
 
-ベータです。**報告が入ってくることが、そのまま品質になります。**
+This is a beta, and **the reports are what turn it into quality**.
 
-**特に壊れやすいところ**（ここを触ってもらえると助かります）:
+**Most likely to break** — these are the ones worth poking at:
 
-1. **日本語入力・IME** — 変換、キーボード上の記号バー
-2. **切断からの復帰(reattach)** — SSH で母艦に繋ぎ、機内モードにする/アプリを閉じる → 戻れるか
-3. **ペイン分割** — 右上の **☰** →「右に分割」。特にタブレット横持ち
-4. **普通のシェル操作** — パイプ、リダイレクト、補完
+1. **Japanese input / IME** — conversion, and the symbol bar above the keyboard
+2. **Reattach after a disconnect** — SSH into a machine, switch to airplane mode
+   or close the app, then come back
+3. **Split panes** — **☰** at the top right → *Split right*. Tablets in
+   landscape especially
+4. **Ordinary shell work** — pipes, redirects, completion
 
-**報告のしかた** — [Discord](https://discord.gg/XU2GZcrRR4) へ:
+**How to report** — on [Discord](https://discord.gg/XU2GZcrRR4):
 
-- 何をしたら、何が起きたか（スクショがあると助かります）
-- **設定（右上の ⚙）→ ヘルプ → バージョン情報 → 「コピー」** で取れる数行を貼ってください
-  （バージョン・ビルド・端末情報が入ります）
-
----
-
-**English**: This is a beta, and it stops working 180 days after it was built —
-the exact date is in **Settings → Help → About**. The areas most likely to break
-are IME/text input, reconnect-and-reattach after losing the network, split panes
-on a tablet, and ordinary shell work (pipes, redirects, completion). Report on
-[Discord](https://discord.gg/XU2GZcrRR4) with what you did, what happened, and
-the few lines from **Settings → Help → About → Copy**.
+- What you did, and what happened (a screenshot helps)
+- Paste the few lines from **Settings (⚙) → Help → About → Copy**
+  (version, build, and device info)
 
 ## Status
 
