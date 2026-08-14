@@ -2,9 +2,6 @@
 
 [日本語版はこちら (README_JA.md)](./README_JA.md)
 
-A real shell in your pocket — a terminal with panes, SSH, and sessions that
-survive disconnects.
-
 This repository ships **prebuilt Android releases**. The source is private.
 
 ## Install (Android)

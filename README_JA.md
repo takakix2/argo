@@ -2,8 +2,6 @@
 
 [English version is available here (README.md)](./README.md)
 
-ポケットに入る、本物のシェル —— ペイン分割・SSH・切断しても戻れるセッション。
-
 このリポジトリで配っているのは **Android のビルド済みバイナリ**です。ソースは非公開です。
 
 ## インストール（Android）
