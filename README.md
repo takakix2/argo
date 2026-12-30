@@ -2,23 +2,13 @@
 
 [日本語版はこちら (README_JA.md)](./README_JA.md)
 
-This repository ships **prebuilt Android releases**. The source is private.
+**The Android beta is paused.** The downloads have been taken down for now, and there is no date yet
+for the next build.
 
-## Install (Android)
+If you already have a build, it keeps working until its expiry date, 180 days after it was built. The
+date is in **Settings → Help → About**.
 
-1. Download the `.apk` from [Releases](../../releases)
-2. Allow "install from unknown sources" when prompted
-3. Open the downloaded file
-
-**Requirements**: Android 7.0 (API 24) or newer, **arm64-v8a** device.
-
-**Note**: builds signed with a different key cannot be installed over each
-other. If you already have a build from somewhere else, uninstall it first.
-Builds published here share one key, so they update in place.
-
-> ⏳ **A beta build stops working 180 days after it was built.** The exact date
-> is in **Settings → Help → About**. When it expires, replace it with a newer
-> build from this page.
+The iPhone and iPad beta is still open: see [hsh.navii.online](https://hsh.navii.online).
 
 ## Beta feedback
 
@@ -41,4 +31,4 @@ This is a beta, and **the reports are what turn it into quality**.
 
 ## Status
 
-Beta.
+Paused.
